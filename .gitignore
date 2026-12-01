@@ -1,0 +1,8 @@
+*.asv
+*.m~
+*.autosave
+*.mex*
+slprj/
+.DS_Store
+Thumbs.db
+.vscode/
